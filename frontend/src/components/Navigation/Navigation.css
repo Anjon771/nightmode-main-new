@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&family=Montserrat:wght@500&display=swap');
+
+
+.navbar-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bolder;
+  font-size: 2.5em;
+}
+
+.upper-right-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  height: 50px;
+  width: 50px;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  border: none;
+  color:#FF5A5F;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.create-spot {
+  font-family: 'Montserrat';
+  font-size: 16px;
+  display: flex;
+  position: absolute;
+  right: 150px;
+  top: 35px;
+}
+
+.navbar-text {
+  margin-top: 13px;
+  margin-left: 18px;
+}
+
+.fa-bars {
+  margin-right: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+.profile-dropdown {
+  position: absolute;
+  right: 30px;
+  top: 75px;
+  border: black solid 2px;
+  padding: 8px;
+  background-color: #1E1E1E;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.profile-dropdown li {
+  padding: 5px;
+  color: #FF5A5F;
+  font-weight: bolder;
+  padding-bottom: 10px;
+  margin-left: 10px;
+}
+
+.logout-btn {
+  color: white;
+  background-color: #FF5A5F;
+  border: 2px black solid;
+  border-radius: 30px;
+  padding: 10px;
+  padding-right: 25px;
+  padding-left: 25px;
+  cursor: pointer;
+  display: flex;
+  font-family: 'Montserrat';
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 50px;
+    font-family: 'Montserrat';
+    border-bottom: 2px solid gray;
+    padding-bottom: 28px;
+}
+
+.profile-dropdown li {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.nav-bar li {
+  display: flex;
+  align-items: center;
+}
+
+.modals button {
+  color: #FF5A5F;
+  text-decoration: none;
+  font-size: 16px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.nav-bar a {
+  color: #FF5A5F;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal-btn {
+  margin-top: 10px;
+  font-family: 'Montserrat';
+}
+
+.modals {
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  background-color: #1E1E1E;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.modals > * {
+  margin-bottom: 10px;
+}
+
+.manage-spots {
+  border-top: #FF5A5F 2px solid;
+  border-bottom: #FF5A5F 2px solid;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
